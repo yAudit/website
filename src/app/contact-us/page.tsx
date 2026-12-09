@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Header from "@/modules/Navbar/Header";
-import ContactUs from "@/modules/Contact";
+import PipedriveRedirect from "@/modules/Contact/PipedriveRedirect";
 import Footer from "@/modules/Footer";
 import { JsonLd } from "@/components/JsonLd";
 import { breadcrumbJsonLd } from "@/lib/structured-data";
@@ -17,7 +17,7 @@ export default function ContactPage() {
     <div className="flex flex-col bg-white text-black w-full font-default">
       <JsonLd data={breadcrumbJsonLd([{ name: "Home", path: "" }, { name: "Contact Us", path: "/contact-us" }])} />
       <Header />
-      <ContactUs />
+      <PipedriveRedirect />
       <Footer />
     </div>
   );
